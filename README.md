@@ -1,5 +1,9 @@
 # slang-shaders-metal
 
+[![Shader releases](https://github.com/JoeMatt/slang-shaders-metal/workflows/Release%20compiled%20shaders/badge.svg)](https://github.com/JoeMatt/slang-shaders-metal/blob/master/.github/workflows/release.yml)
+[![Latest release](https://img.shields.io/github/v/release/JoeMatt/slang-shaders-metal?label=release)](https://github.com/JoeMatt/slang-shaders-metal/releases/latest)
+[![License](https://img.shields.io/github/license/JoeMatt/slang-shaders-metal)](LICENSE)
+
 A utility to pre-compile RetroArch slang shader presets (`.slangp`) into OpenEmu-compatible compiled shader bundles (`.oecompiledshader`) targeted for Apple's Metal. Ships with a pre-built Apple Silicon `OpenEmuShaders.framework` and `oeshaders` CLI for convenience.
 
 - **Inputs**: a checkout of `slang-shaders`
