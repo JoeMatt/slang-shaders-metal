@@ -1,6 +1,6 @@
 # slang-shaders-metal
 
-[![Shader releases](https://github.com/JoeMatt/slang-shaders-metal/workflows/Release%20compiled%20shaders/badge.svg)](https://github.com/JoeMatt/slang-shaders-metal/blob/master/.github/workflows/release.yml)
+[![Shader releases](https://github.com/JoeMatt/slang-shaders-metal/actions/workflows/release.yml/badge.svg)](https://github.com/JoeMatt/slang-shaders-metal/actions/workflows/release.yml)
 [![Latest release](https://img.shields.io/github/v/release/JoeMatt/slang-shaders-metal?label=release)](https://github.com/JoeMatt/slang-shaders-metal/releases/latest)
 [![License](https://img.shields.io/github/license/JoeMatt/slang-shaders-metal)](LICENSE)
 
